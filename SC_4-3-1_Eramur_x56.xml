@@ -1,5 +1,5 @@
-<ActionMaps version="1" optionsVersion="2" rebindVersion="2" profileName="SC_4-3-1_Eramur_x56">
- <CustomisationUIHeader label="SC_4-3-1_Eramur_x56" description="" image="">
+<ActionMaps version="1" optionsVersion="2" rebindVersion="2" profileName="SC_5-0_Eramur_x56">
+ <CustomisationUIHeader label="SC_5-0_Eramur_x56" description="" image="">
   <devices>
    <keyboard instance="1"/>
    <mouse instance="1"/>
@@ -35,6 +35,12 @@
   <action name="v_operator_mode_cycle_forward">
    <rebind input="js2_button10"/>
   </action>
+  <action name="v_toggle_all_doorlocks">
+   <rebind input="js2_button15"/>
+  </action>
+  <action name="v_toggle_all_doors">
+   <rebind input="js2_button14"/>
+  </action>
   <action name="v_toggle_mining_mode">
    <rebind input="js2_ "/>
   </action>
@@ -55,26 +61,17 @@
   </action>
  </actionmap>
  <actionmap name="spaceship_general">
-  <action name="v_close_all_doors">
-   <rebind input="js2_button14" activationMode="delayed_hold_no_retrigger"/>
-  </action>
   <action name="v_flightready">
    <rebind input="js2_button18"/>
-  </action>
-  <action name="v_lock_all_doors">
-   <rebind input="js2_button15" activationMode="tap"/>
-  </action>
-  <action name="v_open_all_doors">
-   <rebind input="js2_button14" activationMode="tap"/>
   </action>
   <action name="v_self_destruct">
    <rebind input="js2_ " activationMode="delayed_press"/>
   </action>
-  <action name="v_unlock_all_doors">
-   <rebind input="js2_button15" activationMode="delayed_hold_no_retrigger"/>
-  </action>
  </actionmap>
  <actionmap name="spaceship_view">
+  <action name="v_ads_toggle">
+   <rebind input="js2_button17"/>
+  </action>
   <action name="v_view_cycle_fwd">
    <rebind input="js2_ "/>
   </action>
@@ -96,7 +93,7 @@
    <rebind input="js2_button2"/>
   </action>
   <action name="v_auto_precision_mode_toggle">
-   <rebind input="js2_button17"/>
+   <rebind input="js2_button9"/>
   </action>
   <action name="v_autoland">
    <rebind input="js2_ " activationMode="delayed_hold_no_retrigger"/>
@@ -104,14 +101,17 @@
   <action name="v_ifcs_speed_limiter_abs">
    <rebind input="js2_z"/>
   </action>
+  <action name="v_ifcs_speed_limiter_toggle">
+   <rebind input="js2_ "/>
+  </action>
   <action name="v_ifcs_toggle_esp">
    <rebind input="js2_ "/>
   </action>
   <action name="v_ifcs_toggle_gforce_safety">
    <rebind input="js2_ "/>
   </action>
-  <action name="v_ifcs_toggle_gravity_compensation">
-   <rebind input="js2_button16"/>
+  <action name="v_ifcs_vector_decoupling_on">
+   <rebind input="js2_button33"/>
   </action>
   <action name="v_master_mode_cycle">
    <rebind input="js2_button8"/>
@@ -148,14 +148,6 @@
   </action>
   <action name="v_vtol_toggle">
    <rebind input="js2_button7"/>
-  </action>
- </actionmap>
- <actionmap name="spaceship_docking">
-  <action name="v_invoke_docking">
-   <rebind input="js2_button32" activationMode="delayed_hold_no_retrigger"/>
-  </action>
-  <action name="v_toggle_docking_mode">
-   <rebind input="js2_button32"/>
   </action>
  </actionmap>
  <actionmap name="spaceship_targeting">
@@ -225,6 +217,12 @@
   </action>
  </actionmap>
  <actionmap name="spaceship_scanning">
+  <action name="v_dec_scan_focus_level">
+   <rebind input="js2_button30"/>
+  </action>
+  <action name="v_inc_scan_focus_level">
+   <rebind input="js2_button31"/>
+  </action>
   <action name="v_scanning_trigger_scan">
    <rebind input="js1_button1"/>
   </action>
@@ -282,7 +280,7 @@
   </action>
  </actionmap>
  <actionmap name="spaceship_weapons">
-  <action name="v_weapon_gimbal_mode_cycle_all">
+  <action name="v_weapon_gimbals_state_toggle">
    <rebind input="js2_button29"/>
   </action>
   <action name="v_weapon_preset_attack">
